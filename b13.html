@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<title>10.38 · B13 · Caminhos Urbanos</title>
+<meta name="theme-color" content="#132e31">
+<link rel="stylesheet" href="passeio.css">
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="Passeio em primeira pessoa no B13"></canvas>
+<canvas id="gpu" hidden aria-hidden="true"></canvas>
+<div id="bar" hidden>
+<div class="readout"><b id="current-api">WebGL 2</b><span id="meters">0 m</span><span id="timer">00:00</span></div>
+<div class="tools">
+<button id="sound" aria-pressed="true">Som</button>
+<button id="performance" aria-pressed="false" title="Ver desempenho da cena">FPS</button>
+<button id="fs" hidden>Tela cheia</button>
+<button id="pause">Pausa</button>
+<button id="done" class="lime">Concluir</button></div>
+</div>
+<div id="stats" hidden></div>
+<div id="joy" hidden><span></span></div>
+<div id="tip" hidden></div>
+<div id="sheet">
+<section id="dialog" aria-live="polite">
+<a href="./" class="back">← Caminhos Urbanos</a>
+<div class="kicker">B13 &nbsp; / &nbsp; TESTE 10.38</div>
+<div id="load">
+<h1 id="status">Carregando o bairro</h1>
+<progress id="progress" max="100" value="0"></progress>
+<p id="detail">Preparando o visualizador…</p>
+</div>
+<div id="start" hidden>
+<h1>Praça arborizada</h1>
+<div class="graphics">
+<nav aria-label="Renderização"><a id="gpu-mode" href="b13.html?render=webgpu">WebGPU</a><a id="gl-mode" href="b13.html?render=webgl">WebGL 2 / VR</a></nav>
+<strong id="renderer" role="status"></strong>
+<label hidden><input type="checkbox" id="ambient" checked autocomplete="off"> Sombras de contato</label>
+</div>
+<p class="how"></p>
+<section class="participation" aria-labelledby="participate">
+<h2 id="participate">Registro opcional do teste</h2>
+<p>Ao final, confira os dados e escolha se quer baixar ou compartilhar o ZIP.</p>
+<label><input type="checkbox" autocomplete="off" id="capture" aria-describedby="record-info"><span><b>Autorizo o registro do meu percurso virtual</b></span></label>
+<p id="record-info">O navegador guarda o trajeto, a direção da câmera, os tempos e eventos até você sair da página. Não há envio ao Drive neste teste.</p>
+</section>
+<p id="choice" role="status">Sem marcar a opção, você pode explorar o bairro, sem guardar os dados.</p>
+<div class="buttons"><button class="lime" id="go">Começar passeio →</button><button class="vr" hidden>Entrar em VR</button></div>
+<p class="secondary">O registro inclui código aleatório, data, hora e modo de uso. Interrompa o passeio se sentir desconforto.</p>
+</div>
+<div id="paused" hidden>
+<h1>Passeio em pausa</h1><p class="how"></p>
+<div class="buttons"><button id="continue" class="lime">Continuar</button><button class="vr" hidden>Entrar em VR</button><button id="reset">Voltar ao início</button><button id="end">Concluir</button></div>
+</div>
+<div id="result" hidden>
+<h1>Passeio concluído</h1>
+<p id="totals"></p>
+<div id="files" hidden>
+<p>Confira os dados antes de decidir se quer enviá-los. O registro local se perde ao fechar ou recarregar esta página.</p>
+<details><summary>Conferir os 9 arquivos CSV</summary>
+<select id="list" aria-label="Arquivo do registro"></select><pre id="preview" tabindex="0"></pre></details>
+<section class="copies" aria-labelledby="copy-title">
+<h2 id="copy-title">Sua cópia dos resultados</h2>
+<div class="copy-action"><a id="save" class="button" aria-describedby="save-info">Baixar ZIP ↓</a><span id="save-info">Salva os arquivos no seu aparelho.</span></div>
+<div id="share-row" class="copy-action" hidden><button id="share" aria-describedby="share-info">Compartilhar ZIP</button><span id="share-info">Escolha um aplicativo, como WhatsApp ou e-mail, e quem vai receber o ZIP. Isso não envia os dados à pesquisa automaticamente.</span></div>
+<p id="share-status" role="status"></p>
+</section>
+<details class="mail"><summary>Contato e envio manual por e-mail</summary>
+<p>Se quiser enviar por e-mail, use <b>caiocacholas@id.uff.br</b>. O rascunho abre com o endereço preenchido. Anexe o ZIP que baixou antes de enviar.</p>
+<div class="buttons"><a class="button" href="mailto:caiocacholas@id.uff.br?subject=Caminhos%20Urbanos%20%E2%80%94%20B13%20Web&body=Ol%C3%A1%2C%20Caio%21%0A%0AQuero%20compartilhar%20o%20registro%20do%20meu%20passeio%20no%20B13.%0A%0A">Abrir rascunho ↗</a><button id="copy">Copiar e-mail</button></div>
+<p id="message" role="status"></p>
+</details></div>
+<p id="local"></p>
+<div class="buttons"><a class="button" href="b13.html">Novo passeio</a><a id="exit" class="button" href="./">Sair</a></div>
+</div>
+<div id="failure" hidden><h1>Não foi possível abrir o passeio</h1><p id="why"></p><a href="b13.html?render=webgl" class="button lime">Abrir em WebGL 2</a></div>
+<p id="notice" role="alert"></p>
+</section>
+</div>
+<script src="b13.js"></script>
+<script src="webgpu.js"></script>
+<script src="passeio.js"></script>
+</body></html>

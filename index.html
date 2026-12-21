@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f6ed">
+<title>Caminhos Urbanos · Pesquisa sobre navegação humana | PPGAU UFF</title>
+<meta name="description" content="Explore um bairro virtual em primeira pessoa e conheça a pesquisa da UFF sobre como a forma da cidade influencia nossas escolhas de caminho.">
+<link rel="stylesheet" href="bairro.css">
+<link rel="icon" href="marca.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="wrap">
+<a href="./" class="brand"><img width="39" height="39" src="marca.svg" alt="">Caminhos Urbanos</a>
+<nav aria-label="Navegação"><a href="#pesquisa">A pesquisa</a><a href="#controles">Como explorar</a><a href="#dados">Seus dados</a></nav>
+<div class="institution">PPGAU <span>/</span> UFF</div>
+</header>
+<main>
+<div class="hero wrap">
+<section>
+<p class="over">Navegação humana <i></i> B13 · Web 10.38</p>
+<h1>Como você<br> escolhe <em>seu<br> caminho?</em></h1>
+<p class="lead">Caminhe por um bairro virtual e observe o que chama sua atenção ao decidir por onde seguir.</p>
+<a href="b13.html" class="go">Explorar o bairro <span aria-hidden="true">↗</span></a>
+<p class="small">WebGPU · Cerca de 95 MB no primeiro acesso</p>
+</section>
+<figure>
+<div class="views">
+<img class="picture" id="rua" src="bairro.jpg" alt="Calçada do trecho B13 entre uma rua de casas e uma praça arborizada.">
+<img class="picture" id="planta" src="planta.svg" alt="Planta dos lotes do B13 com o ponto de partida assinalado." hidden>
+<div class="switch" role="group" aria-label="Vista do trecho">
+<button aria-pressed="true" aria-controls="rua">Rua</button><button aria-pressed="false" aria-controls="planta">Planta</button>
+</div>
+</div>
+<figcaption><span><b>B13</b> Praça arborizada</span><span id="legenda">Vista do pedestre</span></figcaption>
+</figure>
+</div>
+<div class="dark">
+<section class="wrap row" id="pesquisa">
+<div><p class="over">01 &nbsp; / &nbsp; A pesquisa</p><h2>O que nos orienta na cidade?</h2></div>
+<div class="copy"><p>Ao chegar a um cruzamento, você talvez reconheça uma praça, procure uma fachada conhecida ou escolha a rua que permite enxergar mais longe.</p>
+<p>A pesquisa <em>Impactos da forma de ambientes urbanos na navegação humana</em> investiga como o traçado das ruas e os elementos que vemos ao caminhar influenciam a escolha e a lembrança de um percurso.</p>
+<p>O B13 é um dos cenários do estudo. Neste teste técnico, você pode explorar o trecho livremente, sem destino obrigatório. As tarefas do experimento completo são realizadas em outra etapa.</p>
+</div>
+</section>
+</div>
+<section class="wrap row" id="controles">
+<div><p class="over">02 &nbsp; / &nbsp; Controles</p><h2>Como explorar</h2><p>O teste usa WebGPU quando disponível e requer WebGL 2 para o motor. Em VR, o passeio usa WebGL 2 e WebXR. Você pode pausar ou concluir quando quiser. Se sentir desconforto, interrompa o passeio.</p></div>
+<div class="devices">
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="4" width="28" height="19" rx="2"/><path d="M16 23v5m-8 0h16"/></svg><div><h3>Computador</h3><p>Ande com as teclas W, A, S e D ou as setas. Arraste o mouse para olhar ao redor. Pressione P ou Esc para pausar.</p></div></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="7" width="29" height="18" rx="3"/><path d="M26 13v6"/></svg><div><h3>iPhone ou Android</h3><p>Vire o celular na horizontal. Deslize o dedo na metade esquerda para andar e na direita para olhar ao redor.</p></div></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9l3-4h16l3 4M5 9h22q3 0 3 4v8q0 4-4 4h-5l-5-5-5 5H6q-4 0-4-4v-8q0-4 3-4Z"/><path d="M8 15h3m10 0h3"/></svg><div><h3>Meta Quest</h3><p>Abra no navegador do visor e escolha <strong>Entrar em VR</strong> quando o WebXR estiver disponível. O analógico esquerdo move, o direito gira e o botão A pausa.</p></div></article>
+</div>
+</section>
+<section class="wrap row" id="dados">
+<div><p class="over">03 &nbsp; / &nbsp; Seus dados</p><h2>Seu registro do teste</h2></div>
+<div class="copy"><p>O registro é opcional neste teste técnico. Se autorizar, você poderá conferir os dados ao final, baixar um ZIP e decidir se quer compartilhá-lo. A versão 10.38 não envia resultados diretamente ao Drive da pesquisa.</p>
+<p>Durante a sessão, o navegador guarda um código aleatório, a data, o horário, o modo de uso, os tempos, os eventos e os movimentos da câmera e do personagem no bairro virtual. Você também pode baixar uma cópia dos seus dados.</p>
+<p>Se preferir apenas conhecer o bairro, explore sem registrar. Nesse caso, não haverá resultados para enviar. O passeio não pede nome, localização real nem e-mail.</p>
+<a href="b13.html" class="go">Explorar o bairro <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="bio"><div><strong>Caio Garcia de Almeida Cacholas</strong><br><a href="mailto:caiocacholas@id.uff.br">caiocacholas@id.uff.br</a></div>
+<div>Programa de Pós-Graduação em Arquitetura e Urbanismo<br>Universidade Federal Fluminense · Orientação de Vinicius M. Netto</div></div>
+<div class="fine"><span>Caminhos Urbanos · Web 10.38</span><div><a href="LICENCAS_GODOT.txt">Licenças do motor</a><a href="FONTES_FOTOGRAFICAS.md">Texturas</a></div></div>
+</div></footer>
+<script>
+const buttons=document.querySelectorAll('.switch button');
+for(const b of buttons)b.onclick=()=>{
+ for(const other of buttons){
+   other.setAttribute('aria-pressed',other===b);
+   document.getElementById(other.getAttribute('aria-controls')).hidden=other!==b;
+ }
+ document.getElementById('legenda').textContent=b===buttons[0]?'Vista do pedestre':'Ponto de partida em verde';
+};
+</script>
+</body></html>
